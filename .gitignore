@@ -1,0 +1,19 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# Rider and Visual Studio
+.idea/
+.vs/
+*.DotSettings.user
+*.suo
+*.user
+*.userprefs
+
+# Local files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+/.github/Showcase.mp4
