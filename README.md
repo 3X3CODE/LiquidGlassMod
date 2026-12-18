@@ -1,4 +1,4 @@
-<!-- <p align="center"><img src=".github/logo.png" width="160" alt=""></p> --> 
+<p align="center"><img src=".github/logo.png" width="160" alt=""></p>
 
 <h1 align="center">Liquid Glass</h1> 
 <p align="center">An implementation of Liquid Glass for Among Us.</p>
